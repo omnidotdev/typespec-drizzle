@@ -6,4 +6,4 @@ on:
 
 jobs:
   checks:
-    uses: omnidotdev/.github/.github/workflows/pr-checks.yml@master
+    uses: omnidotdev/.github/.github/workflows/pr-checks.yml@32f1235054e9ee746732223fcee285628b6ad3b5 # master
