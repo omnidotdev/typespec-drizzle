@@ -71,5 +71,5 @@
     "knip": "^5.82.1",
     "typescript": "5.9.3"
   },
-  "packageManager": "bun@1.4.4"
+  "packageManager": "bun@1.5.0"
 }
